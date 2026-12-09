@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "6ea831ec-35a9-d011-b07e-33bdb569c6b1",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "材质",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

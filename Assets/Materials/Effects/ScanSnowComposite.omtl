@@ -1,0 +1,67 @@
+{
+    "Shader": "ScanSnowComposite",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "None",
+            "DepthTestEnable": "False",
+            "DepthWriteEnable": "False",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+#version 300 es
+#pragma only_renderers glsl30 metal
+#pragma input attributes
+  in vec3 attPosition;
+  in vec2 attTexcoord0;
+#pragma end
+#pragma varying varyings
+  highp vec2 v_uv;
+#pragma end
+#pragma output targets
+  out highp vec4 o_fragColor;
+#pragma end
+#pragma vs attributes varyings
+  precision highp float;
+#pragma end
+#pragma fs varyings targets
+  precision highp float;
+  uniform sampler2D _ScanPhoto;
+  uniform sampler2D _SnowShape;
+  uniform float _BurstPhase;
+#pragma end
+void vertex() {
+  gl_Position = vec4(attPosition.xy, 0.0, 1.0);
+  v_uv = attTexcoord0;
+}
+void fragment() {
+  vec4 snow = texture(_SnowShape, v_uv);
+  vec2 point = v_uv;
+  if (_BurstPhase >= 0.0) {
+    float reach = 0.16 + 0.84 * (1.0 - exp(-2.4 * _BurstPhase));
+    point = (point - 0.5 + vec2(0.0, 0.10 * _BurstPhase * _BurstPhase)) / reach + 0.5;
+  }
+  vec3 photo = texture(_ScanPhoto, clamp(point, vec2(0.01), vec2(0.99))).rgb;
+  float grain = dot(snow.rgb, vec3(0.24, 0.66, 0.10));
+  float rim = 1.0 - smoothstep(0.25, 0.80, snow.a);
+  float ice = smoothstep(0.75, 1.0, grain);
+  vec3 pigment = photo * (0.93 + 0.12 * grain);
+  float frost = 0.045 + 0.12 * ice + 0.30 * rim;
+  vec3 highlight = mix(vec3(0.67,0.79,0.86), vec3(1.0), grain);
+  o_fragColor = vec4(mix(pigment, highlight, frost), snow.a);
+}
+---END a1

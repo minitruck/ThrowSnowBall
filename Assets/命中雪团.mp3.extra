@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "3e5241dd-2904-0ac2-53ee-56bdee3fab5a",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "命中雪团",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Administrator\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\MCP\\temp/snow-one-shots/命中雪团.mp3",
+    "references": []
+  }
+]

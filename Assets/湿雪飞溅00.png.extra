@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "1cb90ba5-3534-85a5-5ff2-db0096ba323b",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "湿雪飞溅00",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:/Users/Administrator/AppData/Local/DouyinAR/Instances/Instance2/MCP/temp/first-person-snow/湿雪飞溅00.png",
+    "references": []
+  }
+]

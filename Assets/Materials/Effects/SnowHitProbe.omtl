@@ -1,0 +1,67 @@
+{
+    "Shader": "SnowHitProbe",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "None",
+            "DepthTestEnable": "False",
+            "DepthWriteEnable": "False",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+#version 300 es
+#pragma only_renderers glsl30 metal
+#pragma input attributes
+  in vec3 attPosition;
+  in vec2 attTexcoord0;
+#pragma end
+#pragma varying varyings
+  highp vec2 v_uv;
+#pragma end
+#pragma output targets
+  out highp vec4 o_fragColor;
+#pragma end
+#pragma vs attributes varyings
+  precision highp float;
+#pragma end
+#pragma fs varyings targets
+  precision highp float;
+  uniform sampler2D _Subject;
+  uniform sampler2D _Pet;
+  uniform sampler2D _Depth;
+  uniform vec4 _Aim;
+#pragma end
+void vertex() {
+  gl_Position = vec4(attPosition.xy, 0.0, 1.0);
+  v_uv = attTexcoord0;
+}
+void fragment() {
+  vec2 p = _Aim.xy;
+  vec2 dx = vec2(0.16,0.0);
+  vec2 dy = vec2(0.0,0.16*_Aim.z);
+  float center=texture(_Depth,p).r;
+  float horiz=(texture(_Depth,p+dx).r+texture(_Depth,p-dx).r)*0.5-center;
+  float vert=(texture(_Depth,p+dy).r+texture(_Depth,p-dy).r)*0.5-center;
+  vec2 e=vec2(0.007,0.007*_Aim.z);
+  float subject=(2.0*texture(_Subject,p).r+texture(_Subject,p+e).r+texture(_Subject,p-e).r)*0.25;
+  float pet=(2.0*texture(_Pet,p).r+texture(_Pet,p+e).r+texture(_Pet,p-e).r)*0.25;
+  o_fragColor=vec4(subject,pet,clamp(max(horiz,vert),0.0,1.0),1.0);
+  if (_Aim.w > 0.5) {
+    o_fragColor=vec4(texture(_Subject,v_uv).r,texture(_Pet,v_uv).r,texture(_Depth,v_uv).r,1.0);
+  }
+}
+---END a1

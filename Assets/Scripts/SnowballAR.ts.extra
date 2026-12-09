@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "4664d911-95e2-da99-fc77-8d34995d53ba",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "SnowballAR",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "F:\\unityfiles\\effect_tansuo\\2026年12月\\AR陀螺\\Assets\\Scripts\\SnowballAR.ts",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

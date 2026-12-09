@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "fd309aa7-6508-7d04-825c-02635f97f4fb",
+      "b": ""
+    },
+    "extraType": "JSAssetDepth",
+    "name": "深度贴图",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "F:\\unityfiles\\effect_tansuo\\2026年12月\\AR陀螺\\Assets\\深度贴图.ODepthJSA",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-000000001542",
+        "propertyName": "JSAssetBaseReference_0"
+      }
+    ]
+  }
+]

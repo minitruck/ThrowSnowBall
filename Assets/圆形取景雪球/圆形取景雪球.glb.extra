@@ -1,0 +1,68 @@
+[
+  {
+    "guid": {
+      "a": "7545884c-b01f-baad-7127-70f0cae632ec",
+      "b": ""
+    },
+    "extraType": "ResItemAssimpAsset",
+    "name": "圆形取景雪球",
+    "version": "0.2.0",
+    "rttiType": "Model",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "importVertexColor": false,
+    "importBlendshape": true,
+    "importAnimation": true,
+    "importVertexAnimation": false,
+    "importNormalTangentBinormal": true,
+    "regenerateNormalTangentBinormal": true,
+    "importCamera": false,
+    "importLights": false,
+    "optimizeAnimation": true,
+    "convertMetersToCentimeters": false,
+    "castShadow": false,
+    "rigMatchArray": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "needAutoRigMatch": true,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Administrator\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\MCP\\temp\\snow-native\\圆形取景雪球.glb",
+    "references": [
+      {
+        "propertyName": "0",
+        "guid": "14113a83-edc9-4180-6966-6895de14c9c9"
+      }
+    ],
+    "materialsGUIDs": [
+      "14113a83-edc9-4180-6966-6895de14c9c9"
+    ],
+    "meshGUIDs": [
+      "44eaf8ad-4041-9342-86f2-3c6dcfeeb7cf"
+    ],
+    "animazGUIDs": [],
+    "animazExtras": []
+  }
+]

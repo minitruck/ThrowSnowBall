@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "d5148090-a2a8-f620-15f9-d550aaa2e86d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "右手五指",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:/Users/Administrator/AppData/Local/DouyinAR/Instances/Instance2/MCP/temp/first-person-snow/右手五指.png",
+    "references": []
+  }
+]

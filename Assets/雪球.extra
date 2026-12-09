@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "27cadcfb-d34b-01a4-fd4f-1c0a96a4c309",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "雪球",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

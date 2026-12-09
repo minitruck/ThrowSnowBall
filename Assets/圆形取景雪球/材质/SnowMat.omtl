@@ -1,0 +1,243 @@
+{
+    "Shader": "Uber",
+    "Pass": [
+        {
+            "MainEntryPath": "3D/BuiltIn/Uber/Uber_v1.asl",
+            "Cull": "None",
+            "DepthWriteEnable": "On",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2",
+                "Normal_v2",
+                "Darken_v2",
+                "Multiply_v2",
+                "Lighten_v2",
+                "Screen_v2",
+                "Linear_Dodge_v2",
+                "Color_Burn_v2",
+                "Color_Dodge_v2",
+                "Overlay_v2",
+                "Soft_Light_v2",
+                "Difference_v2",
+                "Exclusion_v2",
+                "Transmission"
+            ],
+            "ZTest": "Less",
+            "Ausl": "3D/BuiltIn/Uber/Uber_v1.asl"
+        }
+    ],
+    "RenderQueue": 2000,
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+    $omtl_albedo$
+    _AlbedoColor (omtl_color, Color) = [0.967551, 0.981616, 1.000000, 1.000000]
+    _EnableAlbedoTexture (omtl_texture_on, Defs) = 1
+    [_EnableAlbedoTexture] _AlbedoTexture (omtl_texture, 2D) = "Default_Material_Texture_Icon"
+    [_EnableAlbedoTexture] AlbedoTextureUV1 (omtl_use_uv1, Defs) = 0
+    [_EnableAlbedoTexture] _EnableAlphaTest (omtl_alpha_test, Defs) = 0
+    [_EnableAlphaTest] _AlbedoCutoff (omtl_cutoff, Range(0.000000, 1.000000)) = 0.500000
+
+    $omtl_opacity$
+    OpacityTexture (omtl_opacity, Defs) = 0
+    [OpacityTexture] _OpacityTexture (omtl_texture, 2D) = "Default_Material_Texture_Icon"
+
+    $omtl_normal$
+    NormalTexture (omtl_normal, Defs) = 0
+    [NormalTexture] _NormalTexture (omtl_texture, 2D) = "Default_Material_Texture_Normal"
+    [NormalTexture] NormalTextureUV1 (omtl_use_uv1, Defs) = 0
+    [NormalTexture] _NormalStrength (omtl_strength, Range(0.000000, 1.000000)) = 1.000000
+    [NormalTexture] FlipNormals (omtl_flip_backface_normals, Defs) = 1
+    [NormalTexture] _EnableBentNormal (omtl_bent_normal, Defs) = 0
+    [_EnableBentNormal] _BentNormalTexture (omtl_texture, 2D) = "Default_Material_Texture_Normal"
+    [NormalTexture] _EnableDetailNormal (omtl_detail_normal, Defs) = 0
+    [_EnableDetailNormal] _DetailNormalTexture (omtl_texture, 2D) = "Default_Material_Texture_Normal"
+    [_EnableDetailNormal] _DetailNormalTiling (omtl_tiling, Range(1.000000, 100.000000)) = 10.000000
+    [_EnableDetailNormal] _EnableFlake (omtl_flake, Defs) = 0
+    [_EnableFlake] _FlakeTexture (omtl_texture, 2D) = "Default_Material_Texture_Normal"
+    [_EnableFlake] _FlakeStrength (omtl_strength, Range(0.000000, 10.000000)) = 1.000000
+
+    $omtl_mrao$
+    _MRAOMetallic (omtl_metallic, Range(0.000000, 1.000000)) = 0.000000
+    _MRAORoughness (omtl_roughness, Range(0.000000, 1.000000)) = 0.920000
+    _EnableMRAOTexture (omtl_texture_on, Defs) = 0
+    [_EnableMRAOTexture] _MRAOTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [_EnableMRAOTexture] _AO (omtl_ao, Range(0.000000, 1.000000)) = 1.000000
+    [_EnableMRAOTexture] MraoTextureUV1 (omtl_use_uv1, Defs) = 0
+    [_EnableMRAOTexture] AoTextureUV1 (omtl_use_ao_uv1, Defs) = 0
+
+    $omtl_specular$
+    SpecularWorkflow (omtl_specular, Defs) = 1
+    [SpecularWorkflow] _SpecularFactor (omtl_specular_factor, Range(0.000000, 1.000000)) = 0.300000
+    [SpecularWorkflow] _SpecularColor (omtl_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+    [SpecularWorkflow] EnableSpecularTexture (omtl_texture_on, Defs) = 0
+    [EnableSpecularTexture] _SpecularWorkflowTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    _EnvironmentIntensity (omtl_intensity, Range(0.000000, 7.000000), HideInInspector) = 1.000000
+    _EnvironmentRotation (omtl_rotation, Range(0.000000, 1.000000), HideInInspector) = 0.000000
+    _EnvironmentTintColor (omtl_color, Color, HideInInspector) = [1.000000, 1.000000, 1.000000, 1.000000]
+
+    $omtl_emissive$
+    Emissive (omtl_emissive, Defs) = 0
+    _RadianceTexture (omtl_radiance, TextureCube, HideInInspector) = "Default_Texture_Radiance"
+    [Emissive] _EmissiveColor (omtl_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+    [Emissive] _EmissiveIntensity (omtl_intensity, Range(0.000000, 20.000000)) = 1.000000
+    [Emissive] _EmissiveTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [Emissive] EmissiveTextureUV1 (omtl_use_uv1, Defs) = 0
+
+    $omtl_rim_highlight$
+    RimHighlight (omtl_rim_highlight, Defs) = 0
+    [RimHighlight] RimHighlightInvert (omtl_rim_highlight_invert, Defs) = 0
+    [RimHighlight] _RimHighlightColor (omtl_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+    [RimHighlight] _RimHighlightIntensity (omtl_intensity, Range(0.000000, 5.000000)) = 3.000000
+    [RimHighlight] _RimHighlightPower (omtl_power, Range(1.000000, 10.000000)) = 5.000000
+    [RimHighlight] _RimHighlightTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+
+    $omtl_thin_film$
+    ThinFilm (omtl_thin_film, Defs) = 0
+    [ThinFilm] _ThinFilmIOR (omtl_ior, Range(1.000000, 4.000000)) = 1.300000
+    [ThinFilm] _ThinFilmIntensity (omtl_intensity, Range(0.000000, 1.000000)) = 1.000000
+    [ThinFilm] _ThinFilmThicknessMax (omtl_thickness_max, Range(0.000000, 1000.000000)) = 400.000000
+    [ThinFilm] _EnableThinFilmTexture (omtl_texture_on, Defs) = 0
+    [_EnableThinFilmTexture] _ThinFilmTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [_EnableThinFilmTexture] _ThinFilmThicknessMin (omtl_thickness_min, Range(0.000000, 1000.000000)) = 100.000000
+
+    $omtl_coat$
+    Coat (omtl_coat, Defs) = 0
+    [Coat] _CoatIntensity (omtl_intensity, Range(0.000000, 1.000000)) = 0.500000
+    [Coat] _CoatRoughness (omtl_roughness, Range(0.000000, 1.000000)) = 0.000000
+    [Coat] _CoatTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [Coat] _EnableCoatNormal (omtl_coat_normal, Defs) = 0
+    [_EnableCoatNormal] _CoatNormalTexture (omtl_texture, 2D) = "Default_Material_Texture_Normal"
+
+    $omtl_refraction$
+    Refraction (omtl_refraction, Defs) = 0
+    [Refraction] _RefractionTransmittance (omtl_transmittance, Range(0.000000, 1.000000)) = 1.000000
+    [Refraction] EnableRefractionTexture (omtl_texture_on, Defs) = 0
+    [EnableRefractionTexture] _RefractionTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [Refraction] EnableVolume (omtl_volume, Defs) = 0
+    [EnableVolume] _VolumeThickness (omtl_volume_thickness, Range(0.010000, 100.000000)) = 0.010000
+    [EnableVolume] EnableNonInfiniteAttenDist (omtl_noninfinite_atten_dist, Defs) = 0
+    [EnableNonInfiniteAttenDist] _VolumeAttenuationDistance (omtl_attenuation_distance, Range(0.010000, 100.000000)) = 0.010000
+    [EnableNonInfiniteAttenDist] _VolumeAttenuationColor (omtl_attenuation_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+
+    $omtl_dissolve$
+    Dissolve (omtl_dissolve, Defs) = 0
+    [Dissolve] _DissolveArea (omtl_dissolve_area, Range(0.000000, 1.000000)) = 0.500000
+    [Dissolve] _DissolveScale (omtl_scale, Range(0.000000, 3.000000)) = 1.000000
+    [Dissolve] _DissolveWidth (omtl_width, Range(0.000000, 0.100000)) = 0.050000
+    [Dissolve] _DissolveColor (omtl_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+    [Dissolve] _DissolveIntensity (omtl_intensity, Range(1.000000, 100.000000)) = 10.000000
+    [Dissolve] _DissolveEdgeColorGradient (omtl_edge_color_gradient, 2D) = "Default_Material_Texture_White"
+    [Dissolve] _DissolveVertexColor (omtl_vertex_color, Defs) = 0
+    [_DissolveVertexColor] _DissolveNoiseFactor (omtl_noise_factor, Range(0.000000, 1.000000)) = 0.500000
+    [_DissolveVertexColor] _EnableShowVertexColor (omtl_show_vertex_color, Defs) = 0
+
+    $omtl_pearl$
+    Pearl (omtl_pearl, Defs) = 0
+    [Pearl] _PearlFrontColor (omtl_front_color, Color) = [0.000000, 0.000000, 1.000000, 1.000000]
+    [Pearl] _PearlEdgeColor (omtl_edge_color, Color) = [1.000000, 1.000000, 0.000000, 1.000000]
+    [Pearl] _PearlFallOff (omtl_fall_off, Range(0.100000, 50.000000)) = 10.000000
+
+    $omtl_fabric$
+    Fabric (omtl_fabric, Defs) = 0
+    [Fabric] _FabricColor (omtl_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+    [Fabric] _FabricRoughness (omtl_roughness, Range(0.000000, 1.000000)) = 0.000000
+    [Fabric] _EnableFabricTexture (omtl_texture_on, Defs) = 0
+    [_EnableFabricTexture] _FabricTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [Fabric] _FabricLut (omtl_texture, 2D, HideInInspector) = "Material_Texture_Fabric_Lut"
+
+    $omtl_scatter$
+    Scatter (omtl_scatter, Defs) = 0
+    [Scatter] _ScatterIntensity (omtl_intensity, Range(0.000000, 1.000000)) = 1.000000
+    [Scatter] _ScatterThickness (omtl_thickness, Range(0.000000, 1.000000)) = 0.100000
+    [Scatter] _ScatterColor (omtl_color, Color) = [1.000000, 1.000000, 1.000000, 1.000000]
+    [Scatter] _ScatterTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+
+    $omtl_anisotropic$
+    Anisotropic (omtl_anisotropic, Defs) = 0
+    [Anisotropic] _AnisotropyIntensity (omtl_intensity, Range(0.000000, 1.000000)) = 0.500000
+    [Anisotropic] _AnisotropyRotation (omtl_rotation, Range(-1.000000, 1.000000)) = 0.000000
+    [Anisotropic] _AnisotropyTexture (omtl_texture, 2D) = "Default_Material_Anisotropic_Texture"
+
+    $omtl_detail_albedo$
+    DetailAlbedo (omtl_detail_albedo, Defs) = 0
+    [DetailAlbedo] _DetailAlbedoTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+    [DetailAlbedo] _DetailAlbedoScale (omtl_scale, Range(1.000000, 50.000000)) = 1.000000
+
+    $omtl_lightmap$
+    Lightmap (omtl_lightmap, Defs) = 0
+    [Lightmap] _LightmapTexture (omtl_texture, 2D) = "Default_Material_Texture_White"
+
+    $omtl_tone_mapping$
+    ToneMapping (omtl_tone_mapping, Defs) = 0
+
+    $omtl_heightmap$
+    Heightmap (omtl_heightmap, Defs) = 0
+    [Heightmap] _HeightmapTexture (omtl_texture, 2D) = "Default_Material_Texture_Icon"
+    [Heightmap] _HeightmapScale (omtl_scale, Range(0.000000, 1.000000)) = 0.500000
+    [Heightmap] _HeightmapRCS (omtl_relaxed_cone_stepping, Defs) = 0
+
+    $omtl_vertex_animation$
+    VertexAnimBasic (omtl_vertex_animation, Defs) = 0
+    [VertexAnimBasic] _VertexAnimationSpeed (omtl_speed, Vec3) = [0.000000, 0.000000, 0.000000]
+    [VertexAnimBasic] _VertexAnimationFrequency (omtl_frequency, Vec3) = [0.000000, 0.000000, 0.000000]
+    [VertexAnimBasic] _VertexAnimationAmplitude (omtl_amplitude, Vec3) = [0.000000, 0.000000, 0.000000]
+    [VertexAnimBasic] _VertexAnimationBind (omtl_bind, Range(0.000000, 1.000000)) = 0.000000
+    [VertexAnimBasic] _VertexAnimationNoiseFactor (omtl_noise_factor, Range(0.000000, 1.000000)) = 0.000000
+
+    $omtl_uv_control$
+    UVControl (omtl_uv_control, Defs) = 0
+    [UVControl] _Tiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [UVControl] _Offset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [UVControl] _UVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+
+    $omtl_misc_render_setting$
+    VertexColorTinting (omtl_vertex_color_tinting, Defs) = 0
+    _IOR (omtl_ior, Range(1.000000, 4.000000)) = 1.500000
+
+    $omtl_texture_transform$
+    TextureTransform (omtl_texture_transform, HideDefs) = 0
+    [TextureTransform] _AlbedoTextureTransform (omtl_albedo_texture_transform, HideDefs) = 0
+    [_AlbedoTextureTransform] _AlbedoTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_AlbedoTextureTransform] _AlbedoOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_AlbedoTextureTransform] _AlbedoUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _EmissiveTextureTransform (omtl_emissive_texture_transform, HideDefs) = 0
+    [_EmissiveTextureTransform] _EmissiveTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_EmissiveTextureTransform] _EmissiveOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_EmissiveTextureTransform] _EmissiveUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _NormalTextureTransform (omtl_normal_texture_transform, HideDefs) = 0
+    [_NormalTextureTransform] _NormalTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_NormalTextureTransform] _NormalOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_NormalTextureTransform] _NormalUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _MRAOTextureTransform (omtl_mrao_texture_transform, HideDefs) = 0
+    [_MRAOTextureTransform] _MRAOTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_MRAOTextureTransform] _MRAOOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_MRAOTextureTransform] _MRAOUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _AOTextureTransform (omtl_ao_texture_transform, HideDefs) = 0
+    [_AOTextureTransform] _AOTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_AOTextureTransform] _AOOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_AOTextureTransform] _AOUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _RefractionTextureTransform (omtl_refraction_texture_transform, HideDefs) = 0
+    [_RefractionTextureTransform] _RefractionTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_RefractionTextureTransform] _RefractionOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_RefractionTextureTransform] _RefractionUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _FabricTextureTransform (omtl_fabric_texture_transform, HideDefs) = 0
+    [_FabricTextureTransform] _FabricTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_FabricTextureTransform] _FabricOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_FabricTextureTransform] _FabricUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    [TextureTransform] _CoatTextureTransform (omtl_coat_texture_transform, HideDefs) = 0
+    [_CoatTextureTransform] _CoatTiling (omtl_tiling, Vec2) = [1.000000, 1.000000]
+    [_CoatTextureTransform] _CoatOffset (omtl_offset, Vec2) = [0.000000, 0.000000]
+    [_CoatTextureTransform] _CoatUVRotation (omtl_rotation, Range(0.000000, 1.000000)) = 0.000000
+    AE_DIRECTIONAL_3 (AE_DIRECTIONAL_3, Defs, HideInInspector) = 1
+    AE_DIRECTIONAL_2 (AE_DIRECTIONAL_2, Defs, HideInInspector) = 0
+    AE_DIRECTIONAL_1 (AE_DIRECTIONAL_1, Defs, HideInInspector) = 0
+    AE_POINT_2 (AE_POINT_2, Defs, HideInInspector) = 1
+    AE_POINT_1 (AE_POINT_1, Defs, HideInInspector) = 0
+    AE_SPOT_2 (AE_SPOT_2, Defs, HideInInspector) = 1
+    AE_SPOT_1 (AE_SPOT_1, Defs, HideInInspector) = 0
+
+---END UIPROPERTY

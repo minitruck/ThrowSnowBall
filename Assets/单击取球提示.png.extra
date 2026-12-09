@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "91e966c6-e49c-15dc-aa74-d131ad3a587d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "单击取球提示",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:/Users/Administrator/AppData/Local/DouyinAR/Instances/Instance2/MCP/temp/first-person-snow/单击取球提示.png",
+    "references": []
+  }
+]

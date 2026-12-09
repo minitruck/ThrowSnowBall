@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "4d6683b3-285d-5a64-df92-3aaf22310a2b",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "ScanSnowComposite",
+    "version": "0.6.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

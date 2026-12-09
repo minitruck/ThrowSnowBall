@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "1567bf16-2e31-6547-66ec-a6a2f58a4ab7",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "SnowHitProbe",
+    "version": "0.6.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

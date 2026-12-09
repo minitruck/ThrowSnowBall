@@ -1,0 +1,3416 @@
+[
+  {
+    "guid": {
+      "a": "00000000-0000-0000-0000-000000000000",
+      "b": ""
+    },
+    "objGuid": "Guid(7875085725817850609, 329766013828765107)",
+    "extraType": "SceneEditor",
+    "rttiType": "Scene",
+    "signalRegistry": "{\n  \"signals\": []\n}"
+  },
+  {
+    "guid": {
+      "a": "6650d344-b329-42fa-ded0-c30cef8573a7",
+      "b": ""
+    },
+    "objGuid": "Guid(5307357165418367640, 8610724416508861362)",
+    "extraType": "Entity",
+    "name": "通用",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "d6419e1d-856b-b4fd-ffab-c0271d2b5f29",
+      "b": ""
+    },
+    "objGuid": "Guid(5294794836017051280, 15894545132219334079)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "7f59bc9e-c83b-9269-bcfe-2fb536443203",
+      "b": ""
+    },
+    "objGuid": "Guid(5107985443243582203, 15580825618396154814)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 5,
+    "sortMethod": 2,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "1acaa449-080a-2d8d-9d78-39ce8f24cead",
+      "b": ""
+    },
+    "objGuid": "Guid(5007723025088925847, 5725604414722120127)",
+    "extraType": "Entity",
+    "name": "摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "b8a238c8-7b54-21bb-2f2d-1bc9e61c21a0",
+      "b": ""
+    },
+    "objGuid": "Guid(4982109670985674601, 5493231904045678217)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "4984aa8d-7aa9-d9a4-0e8c-8e12e481ce5b",
+      "b": ""
+    },
+    "objGuid": "Guid(4854085281567818477, 16315230441290169251)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.4.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "71a83ad5-09b6-e20f-3bb9-3e34b00b8da6",
+      "b": ""
+    },
+    "objGuid": "Guid(5508038481734824088, 9874221089690005427)",
+    "extraType": "Entity",
+    "name": "雪球投掷控制",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "85c228fa-e34c-b13b-1a4b-6c7407dc2026",
+      "b": ""
+    },
+    "objGuid": "Guid(5361671987212991558, 12163441575191615385)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "3c6ae35e-7f93-6b6b-ec86-509665efcf16",
+      "b": ""
+    },
+    "objGuid": "Guid(4939653394472681681, 15215158630562223269)",
+    "extraType": "UserComponentEditor",
+    "name": "SnowballAR",
+    "version": "0.1.0",
+    "rttiType": "SnowballAR",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "resGuid": "4664d911-95e2-da99-fc77-8d34995d53ba"
+  },
+  {
+    "guid": {
+      "a": "2b4694e5-da65-2ea4-a73e-9fc1c6813b0c",
+      "b": ""
+    },
+    "objGuid": "Guid(5057054308567803917, 12751594653979477401)",
+    "extraType": "Entity",
+    "name": "平行光",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "3D"
+  },
+  {
+    "guid": {
+      "a": "59ab004b-2fb9-5ae3-7018-4c7b3b2aa40e",
+      "b": ""
+    },
+    "objGuid": "Guid(5143578288742733556, 17845325645015616669)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      322,
+      322,
+      10
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "510fdcb1-4932-ffbd-b796-8bd71bb0188f",
+      "b": ""
+    },
+    "objGuid": "Guid(4852880917806695504, 12359982663414336643)",
+    "extraType": "DirectionalLight",
+    "name": "平行光",
+    "version": "0.1.0",
+    "rttiType": "DirectionalLight",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    }
+  },
+  {
+    "guid": {
+      "a": "94a6d0da-d4b1-4724-5a50-7df25f12df6e",
+      "b": ""
+    },
+    "objGuid": "Guid(5121304259759655848, 17753184042769405580)",
+    "extraType": "Entity",
+    "name": "环境光",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "3D"
+  },
+  {
+    "guid": {
+      "a": "481cc5d4-b154-77ac-83e9-eeb475d91292",
+      "b": ""
+    },
+    "objGuid": "Guid(4891585003572907146, 5986166779117405864)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "3fa80dc7-2d8f-c950-9d59-6c98a13ad626",
+      "b": ""
+    },
+    "objGuid": "Guid(5126063532092014574, 1685797948871072162)",
+    "extraType": "EnvironmentLighting",
+    "name": "环境光",
+    "version": "0.1.0",
+    "rttiType": "EnvironmentLight",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    }
+  },
+  {
+    "guid": {
+      "a": "8fda98c4-27b5-04f5-8ab6-4c7296ce58c7",
+      "b": ""
+    },
+    "objGuid": "Guid(5029481746176553174, 12438264968171863222)",
+    "extraType": "Entity",
+    "name": "头部跟踪",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "29788ffe-eccb-cd53-4be9-a8494b993958",
+      "b": ""
+    },
+    "objGuid": "Guid(5643450734168237538, 14209134715106025399)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "c47f70da-3d23-4494-bc7c-1ff816472d7a",
+      "b": ""
+    },
+    "objGuid": "Guid(5239011877033956272, 17273745677742477458)",
+    "extraType": "FaceBindingV2JS",
+    "name": "头部跟踪",
+    "version": "0.2.0",
+    "rttiType": "FaceBinding",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.2.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableCustomBindingInput": false
+  },
+  {
+    "guid": {
+      "a": "c550ea41-72a3-9547-5be5-0be1a17dc8b2",
+      "b": ""
+    },
+    "objGuid": "Guid(4947352654250122246, 9176811532009069471)",
+    "extraType": "Entity",
+    "name": "跟脸雪痕",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "1593adaf-546a-76ee-ea83-abb160d57a5e",
+      "b": ""
+    },
+    "objGuid": "Guid(5486987356607991135, 18197406148837288076)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "7bfe7f62-533c-b225-d3ca-02f5d51b687d",
+      "b": ""
+    },
+    "objGuid": "Guid(4870905357728015217, 16640763499694221987)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": false,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "024efbda-3cef-49aa-a7aa-6e6d14e4c2c9",
+      "b": ""
+    },
+    "objGuid": "Guid(5235152928719937216, 3834371053130354865)",
+    "extraType": "Entity",
+    "name": "取景雪球",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": false,
+    "type": "fbx_child",
+    "isAnimatorBound": false,
+    "modelGUID": "7545884c-b01f-baad-7127-70f0cae632ec",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "3D"
+  },
+  {
+    "guid": {
+      "a": "9409abe3-d5fa-21f5-2b9d-966a661480e5",
+      "b": ""
+    },
+    "objGuid": "Guid(5403745593441220698, 5273785717909613227)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "969743a5-094a-5d7a-5589-7c5d99df2cec",
+      "b": ""
+    },
+    "objGuid": "Guid(4635526250490444617, 15531406726430239640)",
+    "extraType": "Entity",
+    "name": "SnowBall",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": false,
+    "type": "fbx_child",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "3D"
+  },
+  {
+    "guid": {
+      "a": "9cd33d0d-3172-b856-b403-cf26ff55e168",
+      "b": ""
+    },
+    "objGuid": "Guid(4840368992730072437, 17568243907131700874)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "bc766fce-ace0-2cce-362b-a134a0cc9cf5",
+      "b": ""
+    },
+    "objGuid": "Guid(5178945681446401470, 14905108331918384292)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "1c4e4189-8319-519c-b6a7-d226544db4b0",
+      "b": ""
+    },
+    "objGuid": "Guid(5750479517347024751, 3046900514687855258)",
+    "extraType": "Entity",
+    "name": "2D 前景",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "854b0003-9a7a-5d0c-9a8e-2a0b50d19336",
+      "b": ""
+    },
+    "objGuid": "Guid(5748661943723409577, 17219797204548358285)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "1b9be2a5-b21a-7e42-c847-c1abe789c3d9",
+      "b": ""
+    },
+    "objGuid": "Guid(5183353799660884305, 7944027171567766686)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 6,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "e339a0a4-de00-0270-5403-fd49d5373dd1",
+      "b": ""
+    },
+    "objGuid": "Guid(5200448508529647200, 1185949274801153185)",
+    "extraType": "Entity",
+    "name": "2D 摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "3312bdaf-f261-f9ee-1575-bbd1b2c1b117",
+      "b": ""
+    },
+    "objGuid": "Guid(4717444734167299757, 5348811053655862144)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "e438a0cc-d9d4-1cd3-635e-895810bb933d",
+      "b": ""
+    },
+    "objGuid": "Guid(4999774003923885459, 12129474529237013670)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "9521ee57-b089-ae73-741c-2a713eb18a6e",
+      "b": ""
+    },
+    "objGuid": "Guid(5748514163145601954, 15332293338779532163)",
+    "extraType": "Entity",
+    "name": "取景环",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "ffb80a78-a6ac-1cc1-3833-2f733de45055",
+      "b": ""
+    },
+    "objGuid": "Guid(5086337301310265746, 4943536053533002685)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "7ccf4588-5578-f906-f80a-82a52c8b8b15",
+      "b": ""
+    },
+    "objGuid": "Guid(5470058908712564296, 5606152754080236678)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "2abb17fa-207c-1068-8bf3-f08dbb037c6e",
+      "b": ""
+    },
+    "objGuid": "Guid(5658923774213839486, 3339727309257347230)",
+    "extraType": "Entity",
+    "name": "命中碎雪",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "601d3a3d-67c8-86d9-32b6-5ec220ec7041",
+      "b": ""
+    },
+    "objGuid": "Guid(4678563298208795827, 3493241503482016934)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "2cb5d607-5dff-8832-f92e-3070c60bf902",
+      "b": ""
+    },
+    "objGuid": "Guid(5188233714688235170, 4171421070065283761)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "8db5c7d6-0f76-423a-f71a-1cd4fb49268d",
+      "b": ""
+    },
+    "objGuid": "Guid(5630372702354925220, 1593739393269978512)",
+    "extraType": "Entity",
+    "name": "第一人称左手",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "c1b2d416-786c-db3e-a476-b6cec40f1780",
+      "b": ""
+    },
+    "objGuid": "Guid(5120348101934835173, 8807597060105323168)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 0,
+    "verticalConstraint": 0,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "efcc2c5e-0328-21bd-a66b-89cde8c01582",
+      "b": ""
+    },
+    "objGuid": "Guid(4855413270315024438, 5271536206211680142)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "85a8fa64-7e94-2dac-8e02-c6b4248fe3c2",
+      "b": ""
+    },
+    "objGuid": "Guid(5633645774516998674, 17017408095793634972)",
+    "extraType": "Entity",
+    "name": "第一人称右手",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "528921d3-cdfc-4ac9-ad5c-0d3ba0187fea",
+      "b": ""
+    },
+    "objGuid": "Guid(5681858695700167103, 4061692810867672724)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 0,
+    "verticalConstraint": 0,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "0ec83f80-fed1-7d10-86c3-041ad7a88e4a",
+      "b": ""
+    },
+    "objGuid": "Guid(5114649586434316579, 619889150863239331)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "e8506ece-855a-ecb9-5bd0-f673d17e3633",
+      "b": ""
+    },
+    "objGuid": "Guid(5388418079843442803, 5929714209050054070)",
+    "extraType": "Entity",
+    "name": "AR跟踪",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "02d77742-a490-c2bb-fc0b-6c260e32d8da",
+      "b": ""
+    },
+    "objGuid": "Guid(4659004514148738903, 7997378391732766632)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "ff0fc81b-8134-2b05-1a22-b681c4acc301",
+      "b": ""
+    },
+    "objGuid": "Guid(5259110466441758304, 3161442166964966325)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 8,
+    "sortMethod": 2,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "755c5e4a-e217-450e-6713-12d612a01161",
+      "b": ""
+    },
+    "objGuid": "Guid(5749347313666510597, 11953457851807866302)",
+    "extraType": "Entity",
+    "name": "地面追踪基准",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_ar_tracking",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "1cb1656b-e09c-a8de-0258-de790aeb3994",
+      "b": ""
+    },
+    "objGuid": "Guid(5142125609858604817, 5933368549873825982)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "73b79e2d-e0b4-18d3-8589-0b8905f2ae62",
+      "b": ""
+    },
+    "objGuid": "Guid(4957552174059481941, 15510000736984572851)",
+    "extraType": "Entity",
+    "name": "AR摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_ar_tracking",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "a6957f41-c1d4-3a57-41ab-2623f3731178",
+      "b": ""
+    },
+    "objGuid": "Guid(5428333972621983278, 11835124803814240166)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "d13f9ff2-1fba-0db1-8022-d74150399c39",
+      "b": ""
+    },
+    "objGuid": "Guid(4743455978203831040, 4801226183874550659)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "5be20269-c5f7-bf3f-020b-70a15f56b957",
+      "b": ""
+    },
+    "objGuid": "Guid(5702257960165640770, 17067734781642995330)",
+    "extraType": "DeviceTracker",
+    "name": "设备跟踪",
+    "version": "0.1.0",
+    "rttiType": "JSScriptComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    }
+  },
+  {
+    "guid": {
+      "a": "e59940cd-4460-b674-833c-40e7ebbf1a31",
+      "b": ""
+    },
+    "objGuid": "Guid(4867998659023959941, 6646345771937655219)",
+    "extraType": "Entity",
+    "name": "平面跟踪示例模型",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_ar_tracking",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "b8481de0-892b-0283-77ce-136535d9f6c1",
+      "b": ""
+    },
+    "objGuid": "Guid(5036729920318185601, 2161334405913381779)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "1711cf7a-bd07-1385-c06c-033b2d9a6a2a",
+      "b": ""
+    },
+    "objGuid": "Guid(4983288110562562824, 3167208307559529634)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "184dd295-0e80-7013-f22a-6c4b201102e4",
+      "b": ""
+    },
+    "objGuid": "Guid(5307092888476094872, 18378816826079448506)",
+    "extraType": "InteractableObject",
+    "name": "AR手势",
+    "version": "0.1.0",
+    "rttiType": "JSScriptComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    }
+  },
+  {
+    "guid": {
+      "a": "f2102232-41db-e115-6189-71f7c77e05cc",
+      "b": ""
+    },
+    "objGuid": "Guid(5445776722942284651, 2907130667190398869)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "d69ad153-ce23-8070-3d89-e464540c7efe",
+      "b": ""
+    },
+    "objGuid": "Guid(4901552778309420887, 14305650392082015377)",
+    "extraType": "Entity",
+    "name": "AR跟踪 (1)",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "2a636338-cf2e-c010-6ab8-2f8899fded70",
+      "b": ""
+    },
+    "objGuid": "Guid(5292364886016402148, 2641770350561246384)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "b619eec7-947e-ea33-3c95-745cd3222cd6",
+      "b": ""
+    },
+    "objGuid": "Guid(5252349557462010541, 6676039581079854211)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 8,
+    "sortMethod": 2,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "0f52f594-3f42-8cd7-58f5-e3956f58b4d2",
+      "b": ""
+    },
+    "objGuid": "Guid(5471351931646433148, 3620500517494861712)",
+    "extraType": "Entity",
+    "name": "顶面追踪基准",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_ar_tracking",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "eb7ec703-a05a-76ac-d7be-3041330b7543",
+      "b": ""
+    },
+    "objGuid": "Guid(5267494505833007726, 10497355120727752342)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "3d85257e-0fd1-f2aa-9140-32b469ed428b",
+      "b": ""
+    },
+    "objGuid": "Guid(5536021886059041727, 8232961494802907780)",
+    "extraType": "Entity",
+    "name": "AR摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_ar_tracking",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "ce906cc5-f77d-ee5a-42f2-48bfba880fe7",
+      "b": ""
+    },
+    "objGuid": "Guid(5336487926338914397, 6022700434073387905)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "d431256e-32d6-233d-fd81-51fe37b1dbbe",
+      "b": ""
+    },
+    "objGuid": "Guid(5025774839622875164, 3056344711325579159)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "9342272a-2dcd-02e3-db91-a2e6ddce0ce4",
+      "b": ""
+    },
+    "objGuid": "Guid(5097140948348440049, 10453222962467419285)",
+    "extraType": "DeviceTracker",
+    "name": "设备跟踪",
+    "version": "0.1.0",
+    "rttiType": "JSScriptComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    }
+  },
+  {
+    "guid": {
+      "a": "2c81f7a2-4542-fbf4-64e0-02587fdfac90",
+      "b": ""
+    },
+    "objGuid": "Guid(5492553626158131461, 9555413640782104470)",
+    "extraType": "Entity",
+    "name": "天花板跟踪示例模型",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_ar_tracking",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "6403dd21-d58e-79d0-b44d-37412fef263c",
+      "b": ""
+    },
+    "objGuid": "Guid(5441980963716403685, 6088427321229484681)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "d4dfaaa4-c67a-bbef-9a6b-3da1dd69ea46",
+      "b": ""
+    },
+    "objGuid": "Guid(4898584689191322154, 14029885973504075707)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "e9b785c5-2e22-21fa-b606-a9aff4361199",
+      "b": ""
+    },
+    "objGuid": "Guid(4862963500488244594, 7801040804244175771)",
+    "extraType": "InteractableObject",
+    "name": "AR手势",
+    "version": "0.1.0",
+    "rttiType": "JSScriptComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    }
+  },
+  {
+    "guid": {
+      "a": "6c63082b-cdb5-398b-b8e1-4dc9fdc653c2",
+      "b": ""
+    },
+    "objGuid": "Guid(5022023188431032576, 10834207740489216680)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "ba8203bc-fbf7-fe38-6121-b251c7934063",
+      "b": ""
+    },
+    "objGuid": "Guid(5118671869632084007, 8175167503500184458)",
+    "extraType": "Entity",
+    "name": "双手底层",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "162ac51d-ac65-c2b9-1d5e-783ce408121e",
+      "b": ""
+    },
+    "objGuid": "Guid(5630927475281875922, 8616423269419724735)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "358752c7-9ce2-c75b-8d9b-7f1f4c6c9cd8",
+      "b": ""
+    },
+    "objGuid": "Guid(5753455816480249099, 3842549021188873663)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 0,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "3bc793d3-703d-a0f3-93b2-dd4fe20a9485",
+      "b": ""
+    },
+    "objGuid": "Guid(5087896477724703133, 5439063644511795355)",
+    "extraType": "Entity",
+    "name": "脸部命中贴片",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "6a52d795-c5fb-bb4c-1195-19ce694d772d",
+      "b": ""
+    },
+    "objGuid": "Guid(5611924896729185809, 9917102755487201411)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "ece14b2e-7221-6a81-ab34-41b0a955ed26",
+      "b": ""
+    },
+    "objGuid": "Guid(5197700833188371019, 9408905394030684309)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "03484a38-a665-292a-814f-47ecab030e87",
+      "b": ""
+    },
+    "objGuid": "Guid(5229142017704796713, 3484732623959763336)",
+    "extraType": "Entity",
+    "name": "2D 摄像机 (1)",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "9e37ef86-2ef8-0d55-9653-1bc04c7ab49b",
+      "b": ""
+    },
+    "objGuid": "Guid(5139319465205580120, 9877982132357361848)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "1db3a129-18a1-f5a9-6a43-4da72dffd91f",
+      "b": ""
+    },
+    "objGuid": "Guid(5349853923662512076, 7377064070740000411)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.4.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "23a51e4a-3da2-abd7-1006-d166e9a16d2a",
+      "b": ""
+    },
+    "objGuid": "Guid(5532418792899851425, 15976695759608818595)",
+    "extraType": "Entity",
+    "name": "地面雪渍",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "b595315d-39f7-3511-41df-6aed8e0f7aed",
+      "b": ""
+    },
+    "objGuid": "Guid(5472082881717917295, 2126146621402900636)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      -90,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "ecd0a926-b28f-f623-baf0-3c8cea0877d9",
+      "b": ""
+    },
+    "objGuid": "Guid(5648887844029344461, 14057213385008356017)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": false,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "55526011-39ae-eefd-c074-61584d021ded",
+      "b": ""
+    },
+    "objGuid": "Guid(4807136246617846131, 8789745423936640640)",
+    "extraType": "Entity",
+    "name": "顶面雪渍",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "f15d1616-638c-0885-f47a-21122397a2fa",
+      "b": ""
+    },
+    "objGuid": "Guid(5443503537498088289, 14761106227035733378)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      90,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "2163235f-c023-8d36-9be6-4a0f4cfd53c4",
+      "b": ""
+    },
+    "objGuid": "Guid(5557808388008179421, 4239228365018841005)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": false,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "9f098e4d-bf1b-9ab7-dc90-46361d0c104c",
+      "b": ""
+    },
+    "objGuid": "Guid(5191827578260967087, 15082259620375570347)",
+    "extraType": "Entity",
+    "name": "音乐",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "f261a71a-8cf1-3a88-f3ce-27592bafe197",
+      "b": ""
+    },
+    "objGuid": "Guid(5165258970870202390, 970949759966287536)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "7ee56761-c16d-d271-aa0b-8a9a6d515c6f",
+      "b": ""
+    },
+    "objGuid": "Guid(5555321752107873558, 6755930996605077658)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 13,
+    "sortMethod": 2,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "a883f7a9-5cff-b2e2-b7ab-f8879156fd3c",
+      "b": ""
+    },
+    "objGuid": "Guid(5326423896602851966, 17712965175457999269)",
+    "extraType": "Entity",
+    "name": "2D 摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_music",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "0663367f-1386-3a94-9f28-8c5f9e62a582",
+      "b": ""
+    },
+    "objGuid": "Guid(5278942028178925921, 14848528370729414074)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "c1402093-fd6d-3f83-9a03-9c2dbd05d628",
+      "b": ""
+    },
+    "objGuid": "Guid(4999498632477402968, 14420651263025037440)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "015764ba-68f2-29ec-a19f-46e3fab81762",
+      "b": ""
+    },
+    "objGuid": "Guid(5007115487917112647, 5134470619849170623)",
+    "extraType": "Entity",
+    "name": "音效",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_music",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "26ee4414-fd85-77fb-04c2-71c4af706231",
+      "b": ""
+    },
+    "objGuid": "Guid(5744233304073384928, 6655124540857237180)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "933e4868-32e0-42dc-bd01-09fff1ba222d",
+      "b": ""
+    },
+    "objGuid": "Guid(4949222926364618504, 1615400970557499793)",
+    "extraType": "AudioComponent",
+    "name": "音频播放器",
+    "version": "0.3.0",
+    "rttiType": "AudioComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.3.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "audioRef": "84b2309b-a88f-bfbb-eb7d-8b8ddc3cfaa8",
+    "AudioEffectId": "",
+    "AudioEffectCategory": "",
+    "lyricsVolume": 100,
+    "lyricsEntityGuid": "",
+    "lyricsTemplateEntityGuid": "",
+    "subtitleEntityGuid": "",
+    "karaokeEntityGuid": "",
+    "styleResLokiId": "",
+    "prefabGuid": "",
+    "prefabInstanceGuid": ""
+  },
+  {
+    "guid": {
+      "a": "3a9ef6d6-9dcd-b19c-2293-2291a1d92c17",
+      "b": ""
+    },
+    "objGuid": "Guid(5589842802589091198, 13824793525256059804)",
+    "extraType": "Entity",
+    "name": "音效",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_music",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "c1360bbf-c6cb-1440-a465-f600c4553685",
+      "b": ""
+    },
+    "objGuid": "Guid(5222738989815077788, 10561555042912349371)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "ce3fcba9-776d-5057-0edb-3877c813d91c",
+      "b": ""
+    },
+    "objGuid": "Guid(5305582750304375903, 13325476636394964387)",
+    "extraType": "AudioComponent",
+    "name": "音频播放器",
+    "version": "0.3.0",
+    "rttiType": "AudioComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.3.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "audioRef": "3e5241dd-2904-0ac2-53ee-56bdee3fab5a",
+    "AudioEffectId": "",
+    "AudioEffectCategory": "",
+    "lyricsVolume": 100,
+    "lyricsEntityGuid": "",
+    "lyricsTemplateEntityGuid": "",
+    "subtitleEntityGuid": "",
+    "karaokeEntityGuid": "",
+    "styleResLokiId": "",
+    "prefabGuid": "",
+    "prefabInstanceGuid": ""
+  },
+  {
+    "guid": {
+      "a": "3901b328-041a-2a1c-5706-9eae4cee866a",
+      "b": ""
+    },
+    "objGuid": "Guid(4991212612988290181, 18289033166585716611)",
+    "extraType": "Entity",
+    "name": "单击取球提示",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "61a344d0-163b-4d6c-de6c-3c87256c7c2f",
+      "b": ""
+    },
+    "objGuid": "Guid(4960698657263039802, 1840043664132051645)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 0,
+    "verticalConstraint": 0,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "67b1c4e6-4181-07ec-bb9a-310cb53ae356",
+      "b": ""
+    },
+    "objGuid": "Guid(5058017126332200893, 4506306292413575573)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "83eb5160-28e8-d271-5c9e-fbf975184c38",
+      "b": ""
+    },
+    "objGuid": "Guid(4989225756587395258, 7481054324308210351)",
+    "extraType": "Entity",
+    "name": "双击扫描提示",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "03d7df16-dad5-5a96-9b29-8025816a8be6",
+      "b": ""
+    },
+    "objGuid": "Guid(4706088197400391139, 8724632029269620379)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 0,
+    "verticalConstraint": 0,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "da479a27-51b9-84c2-89a3-9b8cd926375d",
+      "b": ""
+    },
+    "objGuid": "Guid(5680616212793918619, 5016203108935982471)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "2324ab72-bbef-6b5d-60f8-4731ef1650a5",
+      "b": ""
+    },
+    "objGuid": "Guid(4803296412880533302, 11872484403705156521)",
+    "extraType": "Entity",
+    "name": "持球投掷提示",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "b1e1b0b4-135f-e4a6-51f9-366c3c2b7b0b",
+      "b": ""
+    },
+    "objGuid": "Guid(5589345375679657553, 13916923256650391742)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 0,
+    "verticalConstraint": 0,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "46f2c074-5c34-3ef6-8826-2e108548dbd5",
+      "b": ""
+    },
+    "objGuid": "Guid(5052295007220236469, 14417784352182487993)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "61844cb3-cf3a-ef9f-3f36-75992d960c8e",
+      "b": ""
+    },
+    "objGuid": "Guid(5726331048880813070, 836642635031361467)",
+    "extraType": "Entity",
+    "name": "猫脸识别",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "3e4daba3-b674-950c-d8ba-f25555857e73",
+      "b": ""
+    },
+    "objGuid": "Guid(4733516486610583213, 17700048625369731475)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "fe1fb0a7-341b-a9d4-bd0f-b9ae26859a46",
+      "b": ""
+    },
+    "objGuid": "Guid(5442300995349594728, 16586646607626771106)",
+    "extraType": "PetFaceCapture",
+    "name": "宠物头部绑定",
+    "version": "0.1.0",
+    "rttiType": "FaceCapture",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "anchor": "Face Center"
+  },
+  {
+    "guid": {
+      "a": "30d61915-9600-f9e0-52c8-d477146749e0",
+      "b": ""
+    },
+    "objGuid": "Guid(5761803469406266830, 6812858241935872925)",
+    "extraType": "Entity",
+    "name": "狗脸识别",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "c3b392e4-324e-2923-9759-388abcc2ea04",
+      "b": ""
+    },
+    "objGuid": "Guid(5594796322379929038, 10354531396841862805)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "3f5e1fde-27d4-4339-cccf-e6bd3ea64fe3",
+      "b": ""
+    },
+    "objGuid": "Guid(4858875228367864412, 579113950520546697)",
+    "extraType": "PetFaceCapture",
+    "name": "宠物头部绑定",
+    "version": "0.1.0",
+    "rttiType": "FaceCapture",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "anchor": "Face Center"
+  },
+  {
+    "guid": {
+      "a": "fee85587-ab43-e1a0-8593-c6b914e03246",
+      "b": ""
+    },
+    "objGuid": "Guid(4890732459593242090, 785247419404447374)",
+    "extraType": "Entity",
+    "name": "命中碎雪与雪渍",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "4f6d38e1-2497-325b-7fbd-9ca6619511ca",
+      "b": ""
+    },
+    "objGuid": "Guid(5244961614395648799, 12830884973949018785)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "6ad69718-7ee3-2083-4a2b-16cd148f5850",
+      "b": ""
+    },
+    "objGuid": "Guid(5162461409683423960, 4405909959964077976)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 0,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "1798275e-79d6-0f0f-1652-82b66e47cfd4",
+      "b": ""
+    },
+    "objGuid": "Guid(5190206265109276830, 703990664201736378)",
+    "extraType": "Entity",
+    "name": "命中层摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "da38bbe7-ccf5-1b83-7433-283ca7129b7a",
+      "b": ""
+    },
+    "objGuid": "Guid(5225812262772496290, 7658388609095408263)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "75bad02b-cbb5-ed79-c4d1-efa02f56eb4a",
+      "b": ""
+    },
+    "objGuid": "Guid(5361909975930178995, 16728943488841654429)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "b3c326e5-a149-186f-88dc-9095a3737715",
+      "b": ""
+    },
+    "objGuid": "Guid(5083962323669877633, 3393533954042750861)",
+    "extraType": "Entity",
+    "name": "甩出后右手",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "8a0efcee-f357-68c8-fdf5-e5884e446745",
+      "b": ""
+    },
+    "objGuid": "Guid(5047999343980262120, 5227231038982328710)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "horizontalConstraint": 0,
+    "verticalConstraint": 0,
+    "linkageScale": 0,
+    "linkageSize": 0
+  },
+  {
+    "guid": {
+      "a": "5e2062a5-7231-f552-af7e-f93c75a1fdc0",
+      "b": ""
+    },
+    "objGuid": "Guid(4811757729788241424, 10139495720731820990)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "greenScreen": false,
+    "arVideoChromaKey": false,
+    "greenKeyManualEnabled": true,
+    "greenKeyKeepShadow": true,
+    "greenKeyScreenColor": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "greenKeyScreenMode": 0,
+    "greenKeyStrength": 1,
+    "greenKeyCoreStrength": 1,
+    "greenKeyCoreRadius": 1,
+    "greenKeyResidualThreshold": 0,
+    "greenKeyResidualSoftness": 1,
+    "greenKeyChromaThreshold": 0,
+    "greenKeyChromaSoftness": 1,
+    "greenKeyOpaqueCore": 0,
+    "greenKeyCoreColor": 0,
+    "greenKeyBlack": 0,
+    "greenKeyWhite": 1,
+    "greenKeyGamma": 1,
+    "greenKeyOpacity": 1,
+    "greenKeyShrink": 0,
+    "greenKeyFeather": 0,
+    "greenKeyRepair": 0,
+    "greenKeyNonScreen": 0,
+    "greenKeyOpaqueEdge": 0,
+    "greenKeyShoeNonScreen": 0,
+    "greenKeyShoeColor": 0,
+    "greenKeyDespill": 0,
+    "greenKeyFragmentCleanup": 0,
+    "greenKeyDespillStrength": 1,
+    "greenKeyFragmentAlpha": 1,
+    "greenKeyFragmentDark": 1,
+    "greenKeyTolerance": 1,
+    "greenKeyShadowStrength": 1,
+    "greenKeyShadowCap": 1,
+    "greenKeyShadowRadius": 1,
+    "greenKeyShadowThreshold": 0,
+    "greenKeyShadowSoftness": 1,
+    "greenKeyGroundOffset": 0,
+    "greenKeyGroundWidth": 1,
+    "greenKeyShadowExtend": 0,
+    "greenKeyShadowContinuous": 0,
+    "greenKeyExtendDistance": 1,
+    "greenKeyBoundaryWidth": 1,
+    "greenKeyScreenEstimate": 0,
+    "greenKeyView": 0
+  },
+  {
+    "guid": {
+      "a": "0cb258b4-6ff3-1bea-7824-99189b748b16",
+      "b": ""
+    },
+    "objGuid": "Guid(4772774789462162071, 1250485108004141467)",
+    "extraType": "Entity",
+    "name": "持球右手前景",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "b0dd3cb7-f9e2-7b39-53fb-4143fa2ceb59",
+      "b": ""
+    },
+    "objGuid": "Guid(5480021800205282223, 15667230393638346372)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "8493fa0e-e0a5-aa87-5f3d-0dfb9b78f10c",
+      "b": ""
+    },
+    "objGuid": "Guid(5514078110458882521, 16437221110758219966)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 6,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "4f29d986-ee8f-7291-ca54-ea12919a6c7e",
+      "b": ""
+    },
+    "objGuid": "Guid(4814283951302466950, 219701691014792882)",
+    "extraType": "Entity",
+    "name": "手中与飞行雪球",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "1345947a-239e-b105-2843-db748f360e0d",
+      "b": ""
+    },
+    "objGuid": "Guid(5315569796655191690, 10792749622402105271)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "e7b41f11-006c-e8c0-fe37-1074d639b512",
+      "b": ""
+    },
+    "objGuid": "Guid(5433041020476481192, 4748816664819337127)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 6,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  }
+]

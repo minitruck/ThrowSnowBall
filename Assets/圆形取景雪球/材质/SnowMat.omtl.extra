@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "14113a83-edc9-4180-6966-6895de14c9c9",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "SnowMat",
+    "version": "0.6.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "D:\\douyin8\\Douyin AR\\Resources\\BuiltinResource\\assets\\OrionShaderLibrary\\3D\\BuiltIn\\Uber\\Uber.omtl",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

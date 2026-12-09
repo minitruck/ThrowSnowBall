@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "f53c55a6-9aba-6989-5033-a9bc129afce6",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Effects",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

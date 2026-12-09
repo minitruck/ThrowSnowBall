@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "84b2309b-a88f-bfbb-eb7d-8b8ddc3cfaa8",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "投掷嗖声",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Administrator\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\MCP\\temp/snow-one-shots/投掷嗖声.mp3",
+    "references": []
+  }
+]

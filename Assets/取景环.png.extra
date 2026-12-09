@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "f6443442-18f0-bb9f-14a5-4a289721006e",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "取景环",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:/Users/Administrator/AppData/Local/DouyinAR/Instances/Instance1/MCP/temp/snow-native/取景环.png",
+    "references": []
+  }
+]

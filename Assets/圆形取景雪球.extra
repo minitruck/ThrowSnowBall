@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "3fde8f03-1fdd-806b-b1e6-90f7f647e031",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "圆形取景雪球",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

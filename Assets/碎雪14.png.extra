@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "23d9b100-8f26-02c1-abe8-03d5f522f3ac",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "碎雪14",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:/Users/Administrator/AppData/Local/DouyinAR/Instances/Instance1/MCP/temp/snow-native/碎雪14.png",
+    "references": []
+  }
+]
